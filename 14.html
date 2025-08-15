@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Meus Links</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    background-color: #e6e6e6;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+  }
+
+  h1 {
+    margin-bottom: 40px;
+    font-size: 2rem;
+  }
+
+  .link-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 250px;
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 10px;
+    color: white;
+    font-size: 1.2rem;
+    text-decoration: none;
+    font-weight: bold;
+    transition: transform 0.2s;
+  }
+
+  .link-button:hover {
+    transform: scale(1.05);
+  }
+
+  .instagram { background-color: #e1306c; }
+  .telegram { background-color: #0088cc; }
+  .discord { background-color: #5865f2; }
+  .threads { background-color: #000000; }
+
+  .icon {
+    width: 24px;
+    height: 24px;
+    margin-right: 10px;
+  }
+
+  /* Threads ícone simples com @ */
+  .threads-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background-color: white;
+    color: black;
+    font-weight: bold;
+    font-size: 16px;
+    margin-right: 10px;
+  }
+</style>
+</head>
+<body>
+
+<h1>Meus Links</h1>
+
+<a href="https://www.instagram.com/yasminduarte1099/profilecard/?igsh=Z3hwbnlwd2xmbjl3" target="_blank" class="link-button instagram">
+  <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/instagram.svg" alt="Instagram" class="icon">
+  Instagram
+</a>
+
+<a href="https://t.me/a22131w" target="_blank" class="link-button telegram">
+  <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/telegram.svg" alt="Telegram" class="icon">
+  Telegram
+</a>
+
+<a href="https://discord.gg/VcQpFyg8V6" target="_blank" class="link-button discord">
+  <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/discord.svg" alt="Discord" class="icon">
+  Discord
+</a>
+
+<a href="https://www.threads.com/@yasminduarte1099" target="_blank" class="link-button threads">
+  <div class="threads-icon">@</div>
+  Threads
+</a>
+
+</body>
+</html>
